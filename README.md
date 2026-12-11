@@ -84,11 +84,11 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 
 ### 🔭 Releases I contributed to
 
-- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.8.7](https://github.com/helmfile/helmfile/releases/tag/v1.8.7), 4 days ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
+- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.9.0](https://github.com/helmfile/helmfile/releases/tag/v1.9.0), today) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
 
 ### 🔨 Recent pull requests
 
-- [perf(state): use `helm history` instead of `helm list` for the post-sync version probe](https://github.com/helmfile/helmfile/pull/2914) on [helmfile/helmfile](https://github.com/helmfile/helmfile) (1 week ago)
+- [perf(state): use `helm history` instead of `helm list` for the post-sync version probe](https://github.com/helmfile/helmfile/pull/2914) on [helmfile/helmfile](https://github.com/helmfile/helmfile) (2 weeks ago)
 
 ### 📓 Gists
 
