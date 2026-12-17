@@ -71,6 +71,8 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 
 ### 👷 Currently working on
 
+- [jdockerty/oomer](https://github.com/jdockerty/oomer) - Simple application to force an OOMKilled container, used for testing `kubectl-oomd` (today)
+- [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin. (1 day ago)
 - [helmfile/helmfile](https://github.com/helmfile/helmfile) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD. (2 weeks ago)
 - [toms-place/karenzulator](https://github.com/toms-place/karenzulator) - Tagesgenaue Simulation auf Basis von §§ 24, 24a, 24b KBGG für die volle Periode 2 Jahre ab Geburt. Höchstbetrag, Wochengeld-Faktor, 61-Tage-Regel, max. 2 Wechsel sowie der Partnerschaftsbonus werden gesetzeskonform berücksichtigt. (6 months ago)
 
@@ -84,11 +86,14 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 
 ### 🔭 Releases I contributed to
 
-- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.9.0](https://github.com/helmfile/helmfile/releases/tag/v1.9.0), 5 days ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
+- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.9.0](https://github.com/helmfile/helmfile/releases/tag/v1.9.0), 6 days ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
+- [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) ([v0.0.7](https://github.com/jdockerty/kubectl-oomd/releases/tag/v0.0.7), 4 years ago) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin.
 
 ### 🔨 Recent pull requests
 
-- [fix: only report containers terminated with reason OOMKilled](https://github.com/jdockerty/kubectl-oomd/pull/24) on [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) (1 day ago)
+- [ci: release image and bump manifest tags on tag push](https://github.com/jdockerty/oomer/pull/2) on [jdockerty/oomer](https://github.com/jdockerty/oomer) (today)
+- [fix: get OOM-killed for real instead of exiting with code 137](https://github.com/jdockerty/oomer/pull/1) on [jdockerty/oomer](https://github.com/jdockerty/oomer) (today)
+- [fix: only report containers terminated with reason OOMKilled](https://github.com/jdockerty/kubectl-oomd/pull/24) on [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) (2 days ago)
 - [perf(state): use `helm history` instead of `helm list` for the post-sync version probe](https://github.com/helmfile/helmfile/pull/2914) on [helmfile/helmfile](https://github.com/helmfile/helmfile) (2 weeks ago)
 
 ### 📓 Gists
