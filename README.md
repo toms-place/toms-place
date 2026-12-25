@@ -87,14 +87,14 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 ### 🔭 Releases I contributed to
 
 - [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) ([v0.0.8](https://github.com/jdockerty/kubectl-oomd/releases/tag/v0.0.8), 1 week ago) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin.
-- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.9.0](https://github.com/helmfile/helmfile/releases/tag/v1.9.0), 1 week ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
+- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.9.0](https://github.com/helmfile/helmfile/releases/tag/v1.9.0), 2 weeks ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
 
 ### 🔨 Recent pull requests
 
 - [ci: release image and bump manifest tags on tag push](https://github.com/jdockerty/oomer/pull/2) on [jdockerty/oomer](https://github.com/jdockerty/oomer) (1 week ago)
 - [fix: get OOM-killed for real instead of exiting with code 137](https://github.com/jdockerty/oomer/pull/1) on [jdockerty/oomer](https://github.com/jdockerty/oomer) (1 week ago)
 - [fix: only report containers terminated with reason OOMKilled](https://github.com/jdockerty/kubectl-oomd/pull/24) on [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) (1 week ago)
-- [perf(state): use `helm history` instead of `helm list` for the post-sync version probe](https://github.com/helmfile/helmfile/pull/2914) on [helmfile/helmfile](https://github.com/helmfile/helmfile) (3 weeks ago)
+- [perf(state): use `helm history` instead of `helm list` for the post-sync version probe](https://github.com/helmfile/helmfile/pull/2914) on [helmfile/helmfile](https://github.com/helmfile/helmfile) (4 weeks ago)
 
 ### 📓 Gists
 
