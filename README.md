@@ -72,7 +72,7 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 ### 👷 Currently working on
 
 - [jdockerty/oomer](https://github.com/jdockerty/oomer) - Simple application to force an OOMKilled container, used for testing `kubectl-oomd` (1 week ago)
-- [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin. (1 week ago)
+- [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin. (2 weeks ago)
 - [helmfile/helmfile](https://github.com/helmfile/helmfile) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD. (1 month ago)
 - [toms-place/karenzulator](https://github.com/toms-place/karenzulator) - Tagesgenaue Simulation auf Basis von §§ 24, 24a, 24b KBGG für die volle Periode 2 Jahre ab Geburt. Höchstbetrag, Wochengeld-Faktor, 61-Tage-Regel, max. 2 Wechsel sowie der Partnerschaftsbonus werden gesetzeskonform berücksichtigt. (6 months ago)
 
@@ -86,7 +86,7 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 
 ### 🔭 Releases I contributed to
 
-- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.10.0](https://github.com/helmfile/helmfile/releases/tag/v1.10.0), today) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
+- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.10.0](https://github.com/helmfile/helmfile/releases/tag/v1.10.0), 1 day ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
 - [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) ([v0.0.8](https://github.com/jdockerty/kubectl-oomd/releases/tag/v0.0.8), 1 week ago) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin.
 
 ### 🔨 Recent pull requests
