@@ -86,7 +86,7 @@ Outside work I go cycling, play padel tennis and spend time with my family. I be
 
 ### 🔭 Releases I contributed to
 
-- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.10.0](https://github.com/helmfile/helmfile/releases/tag/v1.10.0), 2 days ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
+- [helmfile/helmfile](https://github.com/helmfile/helmfile) ([v1.10.0](https://github.com/helmfile/helmfile/releases/tag/v1.10.0), 3 days ago) - Declaratively deploy your Kubernetes manifests, Kustomize configs, and Charts as Helm releases. Generate all-in-one manifests for use with ArgoCD.
 - [jdockerty/kubectl-oomd](https://github.com/jdockerty/kubectl-oomd) ([v0.0.8](https://github.com/jdockerty/kubectl-oomd/releases/tag/v0.0.8), 2 weeks ago) - Show pods/containers which have recently been 'OOMKilled', as a kubectl plugin.
 
 ### 🔨 Recent pull requests
